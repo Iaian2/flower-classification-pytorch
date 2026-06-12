@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude / AI assistant config
+.claude/
+
+# Model checkpoints (.pth files are large)
+*.pth
+
+# Dataset files (large, should be downloaded separately)
+data/
+data_split/
+archive.zip
+*.zip
+
+# Generated results (optional: commit these if you want to share results)
+results/*.png
+results/*.json
+results/*.txt
+results/*.pth
+
+# Training logs
+logs/
+
+# Reports
+report/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Keep directory structures
+!results/.gitkeep
+!logs/.gitkeep
